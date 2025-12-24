@@ -1,7 +1,7 @@
-[Первый пр с ci-cd](https://github.com/digmag/Ai-test-project/pull/2)
-[Второй пр с ci-cd (Фикы)](https://github.com/digmag/Ai-test-project/pull/3)
-[Третий пр с ci-cd (Изменение пайплайна на собственный раннер)](https://github.com/digmag/Ai-test-project/pull/6)
-[Четвертый пр с ci-cd (Исправления после измененного пайплайна)](https://github.com/digmag/Ai-test-project/pull/7)
+[Первый пр с ci-cd](https://github.com/digmag/Ai-test-project/pull/2)  
+[Второй пр с ci-cd (Фикы)](https://github.com/digmag/Ai-test-project/pull/3)  
+[Третий пр с ci-cd (Изменение пайплайна на собственный раннер)](https://github.com/digmag/Ai-test-project/pull/6)  
+[Четвертый пр с ci-cd (Исправления после измененного пайплайна)](https://github.com/digmag/Ai-test-project/pull/7)  
 
 Промпты
 ```
